@@ -33,7 +33,7 @@ It provides REST APIs for:
 
 # 📁 Project Structure
 
-```
+```pgsql
 shopitlow-backend/
 │
 ├── config/
